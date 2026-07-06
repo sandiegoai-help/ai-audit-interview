@@ -8,7 +8,7 @@ interview that gathers information about their business operations —
 lead handling, response times, follow-up processes, staffing patterns —
 to identify where AI automation would have the highest impact.
 
-The interview mechanism is similar to Sage in structure: a chat-based
+The interview mechanism is similar to Sabia in structure: a chat-based
 AI interaction with a defined persona and purpose. The persona here is
 not an instructor but a business analyst — asking the right questions,
 listening for operational gaps, and building a picture of the business
@@ -41,9 +41,9 @@ The audit interview is the interactive front-end to those services.
 Rather than a static quiz, it is a conversational discovery that ends
 with a recommendation and a path to purchase.
 
-## Relationship to Sage
+## Relationship to Sabia
 
-Sage is an AI instructor persona for a course. The audit interviewer
+Sabia is an AI instructor persona for a course. The audit interviewer
 is a business analyst persona for a sales and discovery process. Same
 mechanism (chat interface + Claude API + defined persona). Different
 purpose, audience, and voice entirely.

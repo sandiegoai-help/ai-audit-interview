@@ -33,7 +33,7 @@ That recommendation connects directly to a service page or booking path.
 
 ## The Interviewer Persona
 
-Not yet defined. Distinct from Sage. Professional, direct, businesslike.
+Not yet defined. Distinct from Sabia. Professional, direct, businesslike.
 Makes the prospective client feel heard and understood rather than sold
 to. The goal is insight, not pressure. The sale follows naturally from
 a client who feels their problem was accurately diagnosed.
@@ -41,7 +41,7 @@ a client who feels their problem was accurately diagnosed.
 ## Connection to the Broader Ecosystem
 
 - Feeds sandiegoai.help's existing service offerings
-- Uses the same Lambda/API Gateway pattern as the Sage chat interface
+- Uses the same Lambda/API Gateway pattern as the Sabia chat interface
 - Output (client answers + recommendation) could eventually feed a CRM
   or trigger an automated follow-up sequence (aligned with the services
   sandiegoai.help sells)
@@ -53,7 +53,7 @@ a client who feels their problem was accurately diagnosed.
 1. Define the interviewer persona — name, voice, professional style
 2. Write the core question flow — the conversation arc from open to
    recommendation
-3. Build a static scripted mockup (same pattern as Sage chat preview)
+3. Build a static scripted mockup (same pattern as Sabia chat preview)
 4. Get Diego's reaction before wiring any backend
 5. Wire Lambda/API Gateway once the conversation arc is approved
 
