@@ -58,7 +58,7 @@ Remote not yet connected.
 
 ## Standing Rules
 
-- Verify work before committing: run it, render it, or otherwise confirm the actual result before offering it for commit — precondition for asking, not a substitute for Diego's sign-off. See `~/OVERSEER-MANUAL.md` → "Verify Before Committing" (2026-07-22).
-- No file deletions without explicit instruction from Diego
+- Verify work before committing: run it, render it, or otherwise confirm the actual result before offering it for commit — precondition for asking, not a substitute for the user's sign-off. See `~/OVERSEER-MANUAL.md` → "Verify Before Committing" (2026-07-22).
+- No file deletions without explicit instruction from the user
 - No permanent changes without confirmation
-- Advise first — this is a concept project until Diego initiates development
+- Advise first — this is a concept project until the user initiates development
